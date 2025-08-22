@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertidor de Moneda</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+
+       <div class="logo">
+      <div class="coin">
+        <div class="front">💱</div>
+        <div class="back">💰</div>
+      </div>
+      <h1>Convertidor</h1>
+    </div>
+
+    <main>
+      <label for="fromCurrency">
+        Convertir <b>de</b>:
+        <select id="fromCurrency" disabled>
+          <option value="COP">Peso Colombiano (COP)</option>
+        </select>
+      </label>
+
+      <label for="toCurrency">
+        Convertir para:
+        <select class="currency-select" id="toCurrency"></select>
+      </label>
+
+      <label>
+        <h3>Valor</h3>
+        <input class="input-currency" placeholder="$10.000,00" type="text" />
+        <button class="convert-btn">Convertir</button>
+        <button class="reset-btn" type="button">Reset</button>
+      </label>
+
+      <section>
+        <div class="currency-box">
+          <p class="currency">Pesos Colombianos</p>
+          <p class="currency-value-to-convert">$0</p>
+        </div>
+        <img class="imag-log" src="" alt="">
+        <div class="currency-box">
+          <p class="currency" id="currency-name">Dólar Americano</p>
+          <p class="currency-value">$0</p>
+        </div>
+      </section>
+
+       <h3>Historial de conversiones</h3>
+      <ul class="history"></ul>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
